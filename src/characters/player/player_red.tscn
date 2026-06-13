@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://playerred"]
+
+[ext_resource type="PackedScene" uid="uid://cx6i4mxbhxb1" path="res://src/characters/base/stickman_base.tscn" id="1_base"]
+
+[node name="PlayerRed" instance=ExtResource("1_base")]
+
+[node name="TorsoVisual" parent="Skeleton2D/Hip/Torso" index="0"]
+color = Color(1, 0.2, 0.2, 1)
+
+[node name="HeadVisual" parent="Skeleton2D/Hip/Torso/Head" index="0"]
+color = Color(1, 0.2, 0.2, 1)
+
+[node name="UpperArm_L_Visual" parent="Skeleton2D/Hip/Torso/UpperArm_L" index="0"]
+color = Color(1, 0.2, 0.2, 1)
+
+[node name="LowerArm_L_Visual" parent="Skeleton2D/Hip/Torso/UpperArm_L/LowerArm_L" index="0"]
+color = Color(1, 0.2, 0.2, 1)
+
+[node name="UpperArm_R_Visual" parent="Skeleton2D/Hip/Torso/UpperArm_R" index="0"]
+color = Color(1, 0.2, 0.2, 1)
+
+[node name="LowerArm_R_Visual" parent="Skeleton2D/Hip/Torso/UpperArm_R/LowerArm_R" index="0"]
+color = Color(1, 0.2, 0.2, 1)
+
+[node name="UpperLeg_L_Visual" parent="Skeleton2D/Hip/UpperLeg_L" index="0"]
+color = Color(1, 0.2, 0.2, 1)
+
+[node name="LowerLeg_L_Visual" parent="Skeleton2D/Hip/UpperLeg_L/LowerLeg_L" index="0"]
+color = Color(1, 0.2, 0.2, 1)
+
+[node name="UpperLeg_R_Visual" parent="Skeleton2D/Hip/UpperLeg_R" index="0"]
+color = Color(1, 0.2, 0.2, 1)
+
+[node name="LowerLeg_R_Visual" parent="Skeleton2D/Hip/UpperLeg_R/LowerLeg_R" index="0"]
+color = Color(1, 0.2, 0.2, 1)

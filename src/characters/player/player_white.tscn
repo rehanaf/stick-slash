@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://playerwhite"]
+
+[ext_resource type="PackedScene" uid="uid://cx6i4mxbhxb1" path="res://src/characters/base/stickman_base.tscn" id="1_base"]
+
+[node name="PlayerWhite" instance=ExtResource("1_base")]
